@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["BBB", " S ", " S "],
+  "key": {"B": "minecraft:amethyst_block", "S": "minecraft:stick"},
+  "result": {"id": "xpcounter:amethyst_pickaxe", "count": 1}
+}
