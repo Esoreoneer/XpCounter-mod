@@ -43,7 +43,7 @@ public class XpCounterLayer {
 
         float textWidth = font.width(text) * SCALE;
         float x = centerX - textWidth / 2.0F;
-        float y = barY + (9 - font.lineHeight * SCALE) / 2.0F;
+        float y = barY - 3;
 
         graphics.pose().pushMatrix();
         graphics.pose().translate(x, y);
